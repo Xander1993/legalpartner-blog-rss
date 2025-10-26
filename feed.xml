@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>LegalPartner Blog</title>
+    <link>https://xander1993.github.io/legalpartner-blog-rss/</link>
+    <description>Blog RSS Feed pentru LegalPartner</description>
+    
+    <item>
+      <title>Primul articol exemplu</title>
+      <link>https://xander1993.github.io/legalpartner-blog-rss/articol-1</link>
+      <description>Acesta este primul articol de exemplu din feed.</description>
+    </item>
+    
+    <item>
+      <title>Al doilea articol exemplu</title>
+      <link>https://xander1993.github.io/legalpartner-blog-rss/articol-2</link>
+      <description>Acesta este al doilea articol de exemplu din feed.</description>
+    </item>
+  </channel>
+</rss>
